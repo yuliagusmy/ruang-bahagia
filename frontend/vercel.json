@@ -5,6 +5,34 @@
       "destination": "https://ruang-bahagia-production.up.railway.app/api/:path*"
     },
     {
+      "source": "/finds",
+      "destination": "http://43.156.250.211/index.html"
+    },
+    {
+      "source": "/finds/",
+      "destination": "http://43.156.250.211/index.html"
+    },
+    {
+      "source": "/finds/privacy",
+      "destination": "http://43.156.250.211/privacy/index.html"
+    },
+    {
+      "source": "/finds/privacy/",
+      "destination": "http://43.156.250.211/privacy/index.html"
+    },
+    {
+      "source": "/finds/p/:slug",
+      "destination": "http://43.156.250.211/p/:slug/index.html"
+    },
+    {
+      "source": "/finds/p/:slug/",
+      "destination": "http://43.156.250.211/p/:slug/index.html"
+    },
+    {
+      "source": "/finds/:path*",
+      "destination": "http://43.156.250.211/:path*"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
