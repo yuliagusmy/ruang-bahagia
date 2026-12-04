@@ -5,6 +5,14 @@
       "destination": "https://ruang-bahagia-production.up.railway.app/api/:path*"
     },
     {
+      "source": "/ig-webhook",
+      "destination": "http://43.156.250.211/ig-webhook"
+    },
+    {
+      "source": "/ig-webhook/:path*",
+      "destination": "http://43.156.250.211/ig-webhook/:path*"
+    },
+    {
       "source": "/finds",
       "destination": "http://43.156.250.211/index.html"
     },
