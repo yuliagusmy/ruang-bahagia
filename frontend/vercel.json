@@ -21,6 +21,14 @@
       "destination": "http://43.156.250.211/index.html"
     },
     {
+      "source": "/finds/track",
+      "destination": "http://43.156.250.211/finds/track"
+    },
+    {
+      "source": "/finds/track/:path*",
+      "destination": "http://43.156.250.211/finds/track/:path*"
+    },
+    {
       "source": "/finds/privacy",
       "destination": "http://43.156.250.211/privacy/index.html"
     },
